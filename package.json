@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "supabase": "supabase",
+    "db:login": "supabase login",
+    "db:link": "supabase link",
+    "db:push": "supabase db push"
+  },
+  "devDependencies": {
+    "supabase": "^2.98.2"
+  }
+}

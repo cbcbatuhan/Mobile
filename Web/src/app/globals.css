@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --muted: #f6f4ff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-primary: #7b61ff;
+  --color-accent: #ff6b6b;
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  /* Bubblebody (Fredoka): yalnızca marka adı — `BrandName` + `font-brand` */
+  --font-brand: var(--font-bubblebody), var(--font-poppins), ui-sans-serif,
+    sans-serif;
+  --font-meta: var(--font-montserrat), ui-sans-serif, sans-serif;
+}
+
+body {
+  @apply bg-background font-sans text-foreground antialiased;
+}
